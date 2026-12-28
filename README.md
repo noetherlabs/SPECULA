@@ -1,3 +1,9 @@
+## Noether Labs · Pyramid wavefront sensing
+
+[Run the CPU example](examples/noether/README.md) to see how reversing a wavefront tilt moves light between detector halves. This branch adds a short demonstration to [SPECULA v1.2.0](https://github.com/ArcetriAdaptiveOptics/SPECULA/tree/v1.2.0).
+
+---
+
 # SPECULA
 Python AO end-to-end simulator
 
